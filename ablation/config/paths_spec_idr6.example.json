@@ -1,0 +1,19 @@
+{
+    "root_path": "/path/to/label-the-sky-2.0/ablation",
+    "objdet_scratch": "/path/to/data/objdet",
+    "image_path": "/path/to/data/objdet/idr6",
+    "catalog_path": "/path/to/data/sample_model",
+    "zps_path": "/path/to/data/iDR5_fields_zps.csv",
+    "tables_path": "/path/to/data",
+    "config_path": "/path/to/label-the-sky-2.0/config",
+    "saved_models_path": "/path/to/label-the-sky-2.0/ablation/runs",
+    "data_path": "/path/to/data/objdet/spec_idr6",
+    "train_img_path": "/path/to/data/objdet/spec_idr6/images/train",
+    "val_img_path": "/path/to/data/objdet/spec_idr6/images/val",
+    "test_img_path": "/path/to/data/objdet/spec_idr6/images/test",
+    "train_label_path": "/path/to/data/objdet/spec_idr6/labels/train",
+    "val_label_path": "/path/to/data/objdet/spec_idr6/labels/val",
+    "test_label_path": "/path/to/data/objdet/spec_idr6/labels/test",
+    "photo_catalog_path": "/path/to/data/objdet/photo_catalog",
+    "deps_path": ""
+}

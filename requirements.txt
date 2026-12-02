@@ -1,0 +1,16 @@
+ultralytics==8.3.192
+torch==2.7.0
+torchvision==0.22.0
+numpy==2.2.5
+pandas==2.2.3
+astropy==7.1.0
+scipy==1.15.2
+matplotlib==3.10.1
+opencv-python==4.10.0.84
+scikit-image==0.25.2
+pillow==11.0.0
+psutil==5.9.0
+PyYAML==6.0.2
+pyarrow==18.1.0
+splusdata==5.56
+adss==1.45

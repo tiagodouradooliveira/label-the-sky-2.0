@@ -1,0 +1,10 @@
+path: /path/to/data/objdet/photo_all_idr6
+train: images/train
+val: images/val
+test: images/test
+channels: 12
+
+names:
+  0: quasar
+  1: star
+  2: galaxy
